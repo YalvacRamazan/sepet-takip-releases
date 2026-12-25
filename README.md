@@ -10,4 +10,6 @@ Sepet Takip uygulamasının çözümü ise, balıkçıların hafızalarını kul
 
 Basit olarak amacı A noktası ve B noktası arasındaki mesafeyi ölçüp buna uygun ulaşım süresi, yakınlık verilerini kaydetmesi ve anlık olarak sepete olan uzaklığı ölçerek avcıların sepetlerine ulaşımını kolaylaştırmaktır.
 
+> Uygulamanın kapsamı şuan sadece Eğirdir Gölü ile sınırlıdır.
+
 > Geliştirilmekte olan bir projedir.
